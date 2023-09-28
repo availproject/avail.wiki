@@ -2,4 +2,4 @@
 - [ ] [Node SubXT](https://github.com/availproject/avail/wiki/Node-Tests#running-node-subxt-tests)
 - [ ] Node - LC Compatibility Tests
 - [ ] Node - LC Load Test
-- [ ] Node - LC Test Suite
+- [ ] Node - LC Cucumber Test Suite
