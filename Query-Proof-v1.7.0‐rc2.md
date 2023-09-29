@@ -33,3 +33,8 @@ Column Numbers: 256;
 | 14 | 243ns                            | 50.556584ms         | 51.554351ms        |
 | - | ...                            | ...         | ...       |
 | Average (first row ignored) | 195.357142857ns  | 52.09085971ms         | 52.77211514ms       |
+
+Total time:
+real    0m15.280s
+user    0m0.496s
+sys     0m0.058s
