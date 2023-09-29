@@ -7,7 +7,7 @@
 
 `payload: 100 x DA call (16 x 1024 Bytes)`
 `total_payload: 100 x 16 x 1024 = 1638400 Bytes = 1.5625 MiB`
-`Build Header extension time 803.567624ms (2x);`
+`Build Header extension time 803.567624ms (2x)`
 
 #### Query Proof
 Cell retrieval count: 8500;
