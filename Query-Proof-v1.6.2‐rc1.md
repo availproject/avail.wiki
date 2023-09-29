@@ -36,6 +36,7 @@ Column Numbers: 256;
 | - | ...                            | ...         | ...       |
 | Average (first row ignored) | 175ns  | 32.89ms        | 34.41ms      |
 
+Total time:
 real    0m10.164s
 user    0m0.479s
 sys     0m0.089s
