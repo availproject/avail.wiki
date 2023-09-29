@@ -11,8 +11,8 @@
 
 #### Query Proof
 Cell retrieval count: 8500;
-Row Number: 256;
-Column Number: 256;
+Row count: 256;
+Column count: 256;
 
 | Sample | Build Block Data Extension Time | Build Proof Time    | Total Time         |
 |--------|----------------------------------|---------------------|--------------------|
