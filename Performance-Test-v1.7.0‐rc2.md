@@ -86,6 +86,9 @@
 | - | Average | 82.81466536ms |
 
 1KiB Load Test: 1.9538ms/1KiB
+
 2KiB Load Test: 1.8703818ms/1KiB
+
 64KiB Load Test: 0.6177986ms/1KiB
+
 128KiB Load Test: 0.6474807ms/1KiB
