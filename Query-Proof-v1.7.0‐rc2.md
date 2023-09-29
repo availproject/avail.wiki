@@ -32,7 +32,7 @@ Column Numbers: 256;
 | 13 | 283ns                            | 52.608346ms         | 53.609371ms        |
 | 14 | 243ns                            | 50.556584ms         | 51.554351ms        |
 | - | ...                            | ...         | ...       |
-| Average (first row ignored) | 195.357142857ns  | 52.09085971ms         | 52.77211514ms       |
+| Average (first row ignored) | 195.36ns  | 52.09ms         | 52.77ms       |
 
 Total time:
 real    0m15.280s
