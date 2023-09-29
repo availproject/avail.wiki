@@ -5,9 +5,9 @@
 `Node Version: v1.7.0-rc2`
 
 
-payload: 100 x DA call (16 x 1024 Bytes)
-total_payload: 100 x 16 x 1024 = 1638400 Bytes = 1.5625 MiB
-Build Header extension time 420.431428ms;
+`payload: 100 x DA call (16 x 1024 Bytes)`
+`total_payload: 100 x 16 x 1024 = 1638400 Bytes = 1.5625 MiB`
+`Build Header extension time 420.431428ms`
 
 #### Query Proof
 Cell retrieval count: 8500;
