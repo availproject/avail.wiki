@@ -3,3 +3,5 @@
 - [ ] Node - LC Compatibility Tests
 - [ ] Node - LC Load Test
 - [ ] Node - LC Cucumber Test Suite
+- [ ] Node - LC App Client Mode (app_id set to 1) + datasubmit call
+- [ ] Node - LC Full Client Mode
