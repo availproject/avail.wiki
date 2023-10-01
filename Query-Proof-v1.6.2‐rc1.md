@@ -7,12 +7,13 @@
 
 `payload: 100 x DA call (16 x 1024 Bytes)`
 `total_payload: 100 x 16 x 1024 = 1638400 Bytes = 1.5625 MiB`
-`Build Header extension time 803.567624ms (2x)`
+#### Header Builder - Build Extension
+Build Header extension time: 2x 803.567624ms
 
 #### Query Proof
-Cell retrieval count: 8500;
-Row count: 256;
-Column count: 256;
+Cell retrieval count: 8500  
+Row count: 256  
+Column count: 256
 
 | Sample | Build Block Data Extension Time | Build Proof Time    | Total Time         |
 |--------|----------------------------------|---------------------|--------------------|
@@ -36,7 +37,7 @@ Column count: 256;
 | - | ...                            | ...         | ...       |
 | Average (first row ignored) | 175ns  | 32.89ms        | 34.41ms      |
 
-Total time:
-real    0m10.164s
-user    0m0.479s
+Total time:  
+real    0m10.164s  
+user    0m0.479s  
 sys     0m0.089s
