@@ -9,7 +9,7 @@
 `total_payload: 100 x 16 x 1024 = 1638400 Bytes = 1.5625 MiB`
 
 #### Header Builder - Build Extension
-`Build Header extension time 793.654356ms`
+Build Header extension time 793.654356ms
 
 #### Query Proof
 Cell retrieval count: 8500;  
