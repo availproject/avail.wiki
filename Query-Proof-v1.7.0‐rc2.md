@@ -12,9 +12,9 @@
 Build Header extension time 420.431428ms
 
 #### Query Proof
-Cell retrieval count: 8500;  
-Row count: 256;  
-Column count: 256;
+Cell retrieval count: 8500  
+Row count: 256  
+Column count: 256
 
 | Sample | Build Block Data Extension Time | Build Proof Time    | Total Time         |
 | - | ----------------------------------|---------------------|--------------------|
