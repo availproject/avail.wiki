@@ -1,1 +1,1 @@
-Welcome to the avail wiki!
+- [Running benchmarks](https://github.com/availproject/avail/wiki/Benchmarks)
