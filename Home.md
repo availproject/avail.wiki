@@ -1,1 +1,2 @@
 - [Running benchmarks](https://github.com/availproject/avail/wiki/Benchmarks)
+- [Run Avail Node together with LCs](https://github.com/availproject/avail/wiki/Running-Avail-Node-Together-With-LCs)
