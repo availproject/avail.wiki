@@ -1,2 +1,3 @@
 - [Running benchmarks](https://github.com/availproject/avail/wiki/Benchmarks)
 - [Run Avail Node together with LCs](https://github.com/availproject/avail/wiki/Running-Avail-Node-Together-With-LCs)
+- [Build Avail Node For Different Linux Flavours](https://github.com/availproject/avail/wiki/Build-Avail-Node-For-Different-Linux-Flavours)
