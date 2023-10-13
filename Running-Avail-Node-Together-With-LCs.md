@@ -136,7 +136,7 @@ EOF
 ```
 
 Open `myconfig1.yaml` in your favorite text editor and change the last line so t hat the subnet address matches your subnet address.
-The subnet address for this guide is `192.168.1.125` so I change it to that, but make sure that you use your own subnet address form step [Subnet Address](#subnet-address)
+The subnet address for this guide is `192.168.1.125` so I change it to that, but make sure that you use your own subnet address from step [Subnet Address](#subnet-address)
 
 ```diff
 - bootstraps = [["12D3KooWS9BZnKansQfo6AHJ54gZbSPTPENHEdr3JWEFJ5NELKAw", "/ip4/192.168.1.124/udp/37000/quic-v1"]]
@@ -146,6 +146,15 @@ The subnet address for this guide is `192.168.1.125` so I change it to that, but
 Run LC
 ```bash
 ./target/release/avail-light --config myconfig1.yaml
+```
+
+#### Output
+
+
+#### Log on Bootstrap
+If LC and Boostrap are successfully paired the following message should be logged in the Boostrap terminal:
+```
+2023-10-13T09:43:53.822521Z  INFO avail_light_bootstrap: Bootstrap done.
 ```
 
 ### Terminal 4: LC Node 2
@@ -168,7 +177,7 @@ EOF
 ```
 
 Open `myconfig2.yaml` in your favorite text editor and change the last line so t hat the subnet address matches your subnet address.
-The subnet address for this guide is `192.168.1.125` so I change it to that, but make sure that you use your own subnet address form step [Subnet Address](#subnet-address)
+The subnet address for this guide is `192.168.1.125` so I change it to that, but make sure that you use your own subnet address from step [Subnet Address](#subnet-address)
 
 ```diff
 - bootstraps = [["12D3KooWS9BZnKansQfo6AHJ54gZbSPTPENHEdr3JWEFJ5NELKAw", "/ip4/192.168.1.124/udp/37000/quic-v1"]]
