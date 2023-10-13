@@ -1,23 +1,24 @@
 # Running Avail Node Together With LCs
-This is a complete guide on how to setup a network of one Node, one Boostrap LC Node and two LC nodes.
-## Manually
+This is a comprehensive guide on how to set up a network comprising one Node, one Bootstrap LC Node, and two LC nodes.
 
+## Manually
 ```bash
-# All our repos will be stored inside the work directory
+# All our repositories will be stored inside the work directory
 mkdir work && cd work
-# Cloning and building Node, LC, Bootstrap LC
+
+# Cloning and Building Node, LC, Bootstrap LC
 git clone https://github.com/availproject/avail.git node && cd node && git checkout v1.7.2 && cargo build --release && cd ./.. \
 git clone https://github.com/availproject/avail-light.git light && cd light && git checkout v1.7.2 && cargo build --release && cd ./.. \
 git clone https://github.com/availproject/avail-light-bootstrap.git boostrap && cd boostrap && git checkout v0.0.1 && cargo build --release && cd ./..
 ```
 
-Create 4 terminal windows. Make sure that the current directory for these terminals is set to our`work`
+Create four terminal windows. Ensure that the current directory for these terminals is set to our work directory.`
 
 ### Terminal 1: Node
 ```bash
 cd node && ./target/release/data-avail --dev
 ```
-> Once the Node is running, wait for it to finalize the first block before continuing with this guide
+> Once the Node is running, wait for it to finalize the first block before proceeding with this guide.
 
 #### Output
 If everything worked correctly, you should see this message:
@@ -67,7 +68,7 @@ If everything worked correctly, you should see this message:
 ```bash
 cd boostrap
 
-# This is one single command, make sure you copy everything
+# This is one single command; make sure you copy everything
 cat << EOF >> myconfig.yaml
 http_server_host = '127.0.0.1'
 http_server_port = 7700
@@ -103,8 +104,7 @@ If everything worked correctly, you should see this message:
 
 #### Subnet Address
 
-From the log remember the subnet address because it is going to be used in the next phase.
-In this case, the subnet address is `192.168.1.125`. You can read it from the last line of the log:
+From the log, remember the subnet address because it is going to be used in the next phase. In this case, the subnet address is 192.168.1.125. You can read it from the last line of the log:
 
 > ... "/ip4/**192.168.1.125**/udp/37000/quic-v1/p2p/12D3KooWS9BZnKansQfo6AHJ54gZbSPTPENHEdr3JWEFJ5NELKAw"
 
@@ -134,8 +134,7 @@ bootstraps = [["12D3KooWS9BZnKansQfo6AHJ54gZbSPTPENHEdr3JWEFJ5NELKAw", "/ip4/192
 EOF
 ```
 
-Open `myconfig1.yaml` in your favorite text editor and change the last line so t hat the subnet address matches your subnet address.
-The subnet address for this guide is `192.168.1.125` so I change it to that, but make sure that you use your own subnet address from step [Subnet Address](#subnet-address)
+Open `myconfig1.yaml` in your favorite text editor and change the last line so that the subnet address matches your subnet address. The subnet address for this guide is 192.168.1.125, so I change it to that. However, make sure that you use your own subnet address from the step[Subnet Address](#subnet-address)
 
 ```diff
 - bootstraps = [["12D3KooWS9BZnKansQfo6AHJ54gZbSPTPENHEdr3JWEFJ5NELKAw", "/ip4/192.168.1.124/udp/37000/quic-v1"]]
@@ -186,8 +185,7 @@ bootstraps = [["12D3KooWS9BZnKansQfo6AHJ54gZbSPTPENHEdr3JWEFJ5NELKAw", "/ip4/192
 EOF
 ```
 
-Open `myconfig2.yaml` in your favorite text editor and change the last line so t hat the subnet address matches your subnet address.
-The subnet address for this guide is `192.168.1.125` so I change it to that, but make sure that you use your own subnet address from step [Subnet Address](#subnet-address)
+Open `myconfig2.yaml` in your favorite text editor and change the last line so that the subnet address matches your subnet address. The subnet address for this guide is 192.168.1.125, so I change it to that. However, make sure that you use your own subnet address from the steptep [Subnet Address](#subnet-address)
 
 ```diff
 - bootstraps = [["12D3KooWS9BZnKansQfo6AHJ54gZbSPTPENHEdr3JWEFJ5NELKAw", "/ip4/192.168.1.124/udp/37000/quic-v1"]]
