@@ -136,7 +136,7 @@ EOF
 ```
 
 Open `myconfig1.yaml` in your favorite text editor and change the last line so t hat the subnet address matches your subnet address.
-The subnet address for this guide is `192.168.1.125` so I change it to that, but make sure that you use your own subnet address form step [Subnet Address](#Subnet Address)
+The subnet address for this guide is `192.168.1.125` so I change it to that, but make sure that you use your own subnet address form step [Subnet Address](#subnet-address)
 
 ```diff
 - bootstraps = [["12D3KooWS9BZnKansQfo6AHJ54gZbSPTPENHEdr3JWEFJ5NELKAw", "/ip4/192.168.1.124/udp/37000/quic-v1"]]
@@ -168,7 +168,7 @@ EOF
 ```
 
 Open `myconfig2.yaml` in your favorite text editor and change the last line so t hat the subnet address matches your subnet address.
-The subnet address for this guide is `192.168.1.125` so I change it to that, but make sure that you use your own subnet address form step [Subnet Address](#Subnet Address)
+The subnet address for this guide is `192.168.1.125` so I change it to that, but make sure that you use your own subnet address form step [Subnet Address](#subnet-address)
 
 ```diff
 - bootstraps = [["12D3KooWS9BZnKansQfo6AHJ54gZbSPTPENHEdr3JWEFJ5NELKAw", "/ip4/192.168.1.124/udp/37000/quic-v1"]]
