@@ -102,7 +102,7 @@ If everything worked correctly, you should see this message:
 2023-10-13T09:25:46.201730Z  INFO avail_light_bootstrap::network::event_loop: Local node is listening on: "/ip4/192.168.1.125/udp/37000/quic-v1/p2p/12D3KooWS9BZnKansQfo6AHJ54gZbSPTPENHEdr3JWEFJ5NELKAw"
 ```
 
-#### Subnet Address
+#### Subnet Address ❗
 
 From the log remember the subnet address because it is going to be used in the next phase.
 In this case, the subnet address is `192.168.1.125`. You can read it from the last line of the log:
@@ -131,7 +131,49 @@ full_node_ws = ["ws://127.0.0.1:9944"]
 app_id = 0
 confidence = 92.0
 avail_path = "avail_path"
-bootstraps = [["12D3KooWS9BZnKansQfo6AHJ54gZbSPTPENHEdr3JWEFJ5NELKAw", "/ip4/192.168.1.125/udp/37000/quic-v1"]]
+bootstraps = [["12D3KooWS9BZnKansQfo6AHJ54gZbSPTPENHEdr3JWEFJ5NELKAw", "/ip4/192.168.1.124/udp/37000/quic-v1"]]
 EOF
+```
 
+Open `myconfig1.yaml` in your favorite text editor and change the last line so t hat the subnet address matches your subnet address.
+
+```diff
+- bootstraps = [["12D3KooWS9BZnKansQfo6AHJ54gZbSPTPENHEdr3JWEFJ5NELKAw", "/ip4/192.168.1.124/udp/37000/quic-v1"]]
++ bootstraps = [["12D3KooWS9BZnKansQfo6AHJ54gZbSPTPENHEdr3JWEFJ5NELKAw", "/ip4/192.168.1.125/udp/37000/quic-v1"]]
+```
+
+Run LC
+```bash
+./target/release/avail-light --config myconfig1.yaml
+```
+
+### Terminal 4: LC Node 2
+```bash
+cd light
+
+# This is one single command, make sure you copy everything
+cat << EOF >> myconfig2.yaml
+log_level = "info"
+http_server_host = "127.0.0.3"
+http_server_port = "7002"
+secret_key = { seed = "avail-2" }
+port = 37002
+full_node_ws = ["ws://127.0.0.1:9944"]
+app_id = 0
+confidence = 92.0
+avail_path = "avail_path2"
+bootstraps = [["12D3KooWS9BZnKansQfo6AHJ54gZbSPTPENHEdr3JWEFJ5NELKAw", "/ip4/192.168.1.124/udp/37000/quic-v1"]]
+EOF
+```
+
+Open `myconfig2.yaml` in your favorite text editor and change the last line so t hat the subnet address matches your subnet address.
+
+```diff
+- bootstraps = [["12D3KooWS9BZnKansQfo6AHJ54gZbSPTPENHEdr3JWEFJ5NELKAw", "/ip4/192.168.1.124/udp/37000/quic-v1"]]
++ bootstraps = [["12D3KooWS9BZnKansQfo6AHJ54gZbSPTPENHEdr3JWEFJ5NELKAw", "/ip4/192.168.1.125/udp/37000/quic-v1"]]
+```
+
+Run LC
+```bash
+./target/release/avail-light --config myconfig2.yaml
 ```
