@@ -2,6 +2,11 @@
 This is a comprehensive guide on how to set up a network comprising one Node, one Bootstrap LC Node, and two LC nodes.
 
 ## Manually
+> You'll need to have the following dependencies installed before proceeding with this guide:
+> - [Rust](https://www.rust-lang.org/learn/get-started)
+> - [Substrate dependencies](https://docs.substrate.io/install/)
+
+
 ```bash
 # All our repositories will be stored inside the work directory
 mkdir work && cd work
