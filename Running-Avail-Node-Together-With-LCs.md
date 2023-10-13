@@ -17,7 +17,7 @@ git clone https://github.com/availproject/avail-light.git light && cd light && g
 git clone https://github.com/availproject/avail-light-bootstrap.git boostrap && cd boostrap && git checkout v0.0.1 && cargo build --release && cd ./..
 ```
 
-Create four terminal windows. Ensure that the current directory for these terminals is set to our work directory.`
+Create four terminal windows. Ensure that the current directory for these terminals is set to our `work` directory.
 
 ### Terminal 1: Node
 ```bash
