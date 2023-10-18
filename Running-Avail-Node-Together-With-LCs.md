@@ -101,8 +101,7 @@ you can safely ignore it.
 
 ### Terminal 3: LC Node 1
 ```bash
-cd light
-./target/release/avail-light
+cd light && ./target/release/avail-light
 ```
 
 #### Output
