@@ -139,19 +139,10 @@ full_node_ws = ["ws://127.0.0.1:9944"]
 app_id = 0
 confidence = 92.0
 avail_path = "avail_path2"
-bootstraps = [["12D3KooWS9BZnKansQfo6AHJ54gZbSPTPENHEdr3JWEFJ5NELKAw", "/ip4/192.168.1.124/udp/37000/quic-v1"]]
+bootstraps = ["/ip4/127.0.0.1/tcp/39000/quic-v1/12D3KooWStAKPADXqJ7cngPYXd2mSANpdgh1xQ34aouufHA2xShz"]
 EOF
-```
 
-Open `myconfig2.yaml` in your favorite text editor and change the last line so that the subnet address matches your subnet address. The subnet address for this guide is 192.168.1.125, so I change it to that. However, make sure that you use your own subnet address from the steptep [Subnet Address](#subnet-address)
-
-```diff
-- bootstraps = [["12D3KooWS9BZnKansQfo6AHJ54gZbSPTPENHEdr3JWEFJ5NELKAw", "/ip4/192.168.1.124/udp/37000/quic-v1"]]
-+ bootstraps = [["12D3KooWS9BZnKansQfo6AHJ54gZbSPTPENHEdr3JWEFJ5NELKAw", "/ip4/192.168.1.125/udp/37000/quic-v1"]]
-```
-
-Run LC
-```bash
+# Run LC
 ./target/release/avail-light --config myconfig2.yaml
 ```
 
