@@ -13,8 +13,8 @@ mkdir work && cd work
 
 # Cloning and Building Node, LC, Bootstrap LC
 git clone https://github.com/availproject/avail.git node && cd node && git checkout v1.7.2 && cargo build --release && cd ./.. \
-git clone https://github.com/availproject/avail-light.git light && cd light && git checkout c5a33c3a5bac0ffe3a2d979f19e24c9c10d71f2b && cargo build --release && cd ./.. \
-git clone https://github.com/availproject/avail-light-bootstrap.git boostrap && cd boostrap && git checkout v0.0.1 && cargo build --release && cd ./..
+git clone https://github.com/availproject/avail-light.git light && cd light && git checkout v1.7.2 && cargo build --release && cd ./.. \
+git clone https://github.com/availproject/avail-light-bootstrap.git boostrap && cd boostrap && git checkout v0.0.2 && cargo build --release && cd ./..
 ```
 
 Create four terminal windows. Ensure that the current directory for these terminals is set to our `work` directory.
@@ -73,26 +73,11 @@ If everything worked correctly, you should see this message:
 ```bash
 cd boostrap
 
-# This is one single command; make sure you copy everything
-cat << EOF >> myconfig.yaml
-http_server_host = '127.0.0.1'
-http_server_port = 7700
-log_level = 'INFO'
-log_format_json = false
-port = 37000
-identify_protocol = '/avail_kad/id/1.0.0'
-identify_agent = 'avail-light-client/rust-client'
-autonat_only_global_ips = false
-kad_connection_idle_timeout = 30
-kad_query_timeout = 60
-bootstrap_period = 300
-ot_collector_endpoint = 'http://otelcollector.avail.tools:4317'
-metrics_network_dump_interval = 360
-secret_key = { seed="light-bootstrap" }
-EOF
+# Workaround
+touch config.yaml
 
 # Run Boostrap LC
-./target/release/avail-light-bootstrap --config myconfig.yaml
+./target/release/avail-light-bootstrap
 ```
 
 #### Output
@@ -107,12 +92,6 @@ If everything worked correctly, you should see this message:
 2023-10-13T09:25:46.201730Z  INFO avail_light_bootstrap::network::event_loop: Local node is listening on: "/ip4/192.168.1.125/udp/37000/quic-v1/p2p/12D3KooWS9BZnKansQfo6AHJ54gZbSPTPENHEdr3JWEFJ5NELKAw"
 ```
 
-#### Subnet Address
-
-From the log, remember the subnet address because it is going to be used in the next phase. In this case, the subnet address is 192.168.1.125. You can read it from the last line of the log:
-
-> ... "/ip4/**192.168.1.125**/udp/37000/quic-v1/p2p/12D3KooWS9BZnKansQfo6AHJ54gZbSPTPENHEdr3JWEFJ5NELKAw"
-
 #### Error message
 If you see an error message like this:
 ```
@@ -123,32 +102,7 @@ you can safely ignore it.
 ### Terminal 3: LC Node 1
 ```bash
 cd light
-
-# This is one single command, make sure you copy everything
-cat << EOF >> myconfig1.yaml
-log_level = "info"
-http_server_host = "127.0.0.2"
-http_server_port = "7001"
-secret_key = { seed = "avail" }
-port = 37001
-full_node_ws = ["ws://127.0.0.1:9944"]
-app_id = 0
-confidence = 92.0
-avail_path = "avail_path"
-bootstraps = [["12D3KooWS9BZnKansQfo6AHJ54gZbSPTPENHEdr3JWEFJ5NELKAw", "/ip4/192.168.1.124/udp/37000/quic-v1"]]
-EOF
-```
-
-Open `myconfig1.yaml` in your favorite text editor and change the last line so that the subnet address matches your subnet address. The subnet address for this guide is 192.168.1.125, so I change it to that. However, make sure that you use your own subnet address from the step[Subnet Address](#subnet-address)
-
-```diff
-- bootstraps = [["12D3KooWS9BZnKansQfo6AHJ54gZbSPTPENHEdr3JWEFJ5NELKAw", "/ip4/192.168.1.124/udp/37000/quic-v1"]]
-+ bootstraps = [["12D3KooWS9BZnKansQfo6AHJ54gZbSPTPENHEdr3JWEFJ5NELKAw", "/ip4/192.168.1.125/udp/37000/quic-v1"]]
-```
-
-Run LC
-```bash
-./target/release/avail-light --config myconfig1.yaml
+./target/release/avail-light
 ```
 
 #### Output
