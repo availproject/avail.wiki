@@ -14,7 +14,7 @@ mkdir work && cd work
 # Cloning and Building Node, LC, Bootstrap LC
 git clone https://github.com/availproject/avail.git node && cd node && git checkout v1.7.2 && cargo build --release && cd ./.. \
 git clone https://github.com/availproject/avail-light.git light && cd light && git checkout v1.7.2 && cargo build --release && cd ./.. \
-git clone https://github.com/availproject/avail-light-bootstrap.git boostrap && cd boostrap && git checkout v0.0.2 && cargo build --release && cd ./..
+git clone https://github.com/availproject/avail-light-bootstrap.git boostrap && cd boostrap && git checkout 11637d5d80de0b051148e69bad48101a8c891280 && cargo build --release && cd ./..
 ```
 
 Create four terminal windows. Ensure that the current directory for these terminals is set to our `work` directory.
@@ -71,13 +71,7 @@ If everything worked correctly, you should see this message:
 
 ### Terminal 2: Bootstrap LC
 ```bash
-cd boostrap
-
-# Workaround
-touch config.yaml
-
-# Run Boostrap LC
-./target/release/avail-light-bootstrap
+cd boostrap && ./target/release/avail-light-bootstrap
 ```
 
 #### Output
