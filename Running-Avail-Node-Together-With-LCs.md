@@ -20,6 +20,7 @@ git clone https://github.com/availproject/avail-light-bootstrap.git boostrap && 
 Create four terminal windows. Ensure that the current directory for these terminals is set to our `work` directory.
 
 ### Terminal 1: Node
+Run the following command:
 ```bash
 cd node && ./target/release/data-avail --dev
 ```
@@ -70,6 +71,7 @@ If everything worked correctly, you should see this message:
 ```
 
 ### Terminal 2: Bootstrap LC
+Run the following command:
 ```bash
 cd boostrap && ./target/release/avail-light-bootstrap
 ```
@@ -94,6 +96,7 @@ If you see an error message like this:
 you can safely ignore it.
 
 ### Terminal 3: LC Node 1
+Run the following command:
 ```bash
 cd light && ./target/release/avail-light
 ```
