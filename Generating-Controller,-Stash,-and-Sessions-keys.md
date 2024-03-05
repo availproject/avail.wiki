@@ -51,7 +51,7 @@ curl --trace-ascii here.txt http://localhost:9933 -H \"Content-Type:application/
 curl --trace-ascii here.txt http://localhost:9933 -H \"Content-Type:application/json;charset=utf-8\" -d \"{\\\"jsonrpc\\\":\\\"2.0\\\",\\\"id\\\":1,\\\"method\\\":\\\"author_insertKey\\\",\\\"params\\\": [\\\"babe\\\",\\\"$CONTROLLER_SR_SEED\\\",\\\"$CONTROLLER_SR_HEX\\\"]}\"
 curl --trace-ascii here.txt http://localhost:9933 -H \"Content-Type:application/json;charset=utf-8\" -d \"{\\\"jsonrpc\\\":\\\"2.0\\\",\\\"id\\\":1,\\\"method\\\":\\\"author_insertKey\\\",\\\"params\\\": [\\\"imon\\\",\\\"$CONTROLLER_SR_SEED\\\",\\\"$CONTROLLER_SR_HEX\\\"]}\"
 curl --trace-ascii here.txt http://localhost:9933 -H \"Content-Type:application/json;charset=utf-8\" -d \"{\\\"jsonrpc\\\":\\\"2.0\\\",\\\"id\\\":1,\\\"method\\\":\\\"author_insertKey\\\",\\\"params\\\": [\\\"audi\\\",\\\"$CONTROLLER_SR_SEED\\\",\\\"$CONTROLLER_SR_HEX\\\"]}\"
-" >> "./keys/script.sh"
+" > "./keys/script.sh"
 
 cat "./keys/script.sh"
 ```
