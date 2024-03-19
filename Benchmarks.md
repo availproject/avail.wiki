@@ -4,7 +4,7 @@
 You can run any benchmark and generate the proper `weight.rs` file. In the following command, we are
 running the benchmarks from `da-control` pallet, and the generated file is 
 
-    $> cargo run --release -p data-avail --features runtime-benchmarks -- \
+    $> cargo run --release -p avail-node --features runtime-benchmarks -- \
         benchmark \
         pallet \
         --chain=dev \
@@ -18,7 +18,7 @@ running the benchmarks from `da-control` pallet, and the generated file is
         --output=./output/weights.rs
 
 To benchmark all extrinsics for all pallets:
-    $> cargo run --release -p data-avail --features runtime-benchmarks -- \
+    $> cargo run --release -p avail-node --features runtime-benchmarks -- \
         benchmark \
         pallet \
         --chain=dev \
